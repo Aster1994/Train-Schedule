@@ -10,6 +10,7 @@ body {
     font-family: 'YekanBakhFa', sans-serif;
     background-color: var(--main-bg);
     color: var(--main-text);
+    overflow-x: hidden;
 }
 
 button {

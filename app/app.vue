@@ -8,3 +8,9 @@
 </template>
 
 <script lang="ts" setup></script>
+
+<style scoped>
+.rtl {
+  direction: rtl;
+}
+</style>
