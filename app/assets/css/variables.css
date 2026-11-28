@@ -1,0 +1,60 @@
+/* Design tokens. Components only use these through Tailwind classes (see tailwind.css). */
+:root {
+  --container-max-width: 1680px;
+
+  --primary: #0f766e;
+  --primary-hover: #115e59;
+  --on-primary: #ffffff;
+  --secondary: #334e68;
+  --danger: #b42318;
+  --success: #067647;
+  --warning: #b54708;
+
+  --main-bg: #f4f6f8;
+  --surface: #ffffff;
+  --main-text: #101828;
+  --main-border: #d9dee6;
+
+  --gray-100: #f2f4f7;
+  --gray-300: #d0d5dd;
+  --gray-500: #667085;
+  --gray-700: #344054;
+  --gray-900: #101828;
+
+  --hero-from: #0f766e;
+  --hero-to: #164e63;
+
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 6%), 0 4px 12px rgb(16 24 40 / 6%);
+  --shadow-popover: 0 12px 32px rgb(16 24 40 / 16%);
+
+  color-scheme: light;
+}
+
+.dark {
+  --primary: #2dd4bf;
+  --primary-hover: #5eead4;
+  --on-primary: #042f2c;
+  --secondary: #9fb3c8;
+  --danger: #f97066;
+  --success: #47cd89;
+  --warning: #fdb022;
+
+  --main-bg: #0b1220;
+  --surface: #121b2e;
+  --main-text: #e6eaf2;
+  --main-border: #27344d;
+
+  --gray-100: #1a2540;
+  --gray-300: #33425f;
+  --gray-500: #98a2b3;
+  --gray-700: #cbd2de;
+  --gray-900: #f2f4f7;
+
+  --hero-from: #0b3b3a;
+  --hero-to: #0d2238;
+
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 30%);
+  --shadow-popover: 0 12px 32px rgb(0 0 0 / 50%);
+
+  color-scheme: dark;
+}
