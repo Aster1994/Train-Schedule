@@ -3,6 +3,7 @@
     <main class="flex-1">
       <NuxtPage />
     </main>
+    <ToastContainer />
   </div>
 </template>
 

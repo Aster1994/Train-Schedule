@@ -8,3 +8,11 @@ export interface SelectOption<T extends string | number = string | number> {
   // icon name with "lucide:" at first
   icon?: string
 }
+
+export type ToastType = 'success' | 'info' | 'warning' | 'error'
+
+export interface Toast {
+  id: number
+  type: ToastType
+  message: string
+}
