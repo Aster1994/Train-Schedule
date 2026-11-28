@@ -1,0 +1,47 @@
+/* (light and dark follow automatically) */
+@import '@jalali-js/vue/date-picker.css';
+
+[data-jalali-datepicker-root] {
+  --jalali-primary: var(--primary);
+  --jalali-primary-fg: var(--on-primary);
+  --jalali-bg: var(--surface);
+  --jalali-fg: var(--main-text);
+  --jalali-border: var(--main-border);
+  --jalali-muted-fg: var(--gray-500);
+  --jalali-hover-bg: var(--gray-100);
+  --jalali-focus-ring: var(--primary);
+  --jalali-shadow: var(--shadow-popover);
+  --jalali-radius: 0.75rem;
+  --jalali-font: inherit;
+  --jalali-font-size: 1rem;
+}
+
+[data-jalali-datepicker-input] {
+  width: 100%;
+  min-height: 3rem;
+  padding-block: 0;
+  padding-inline: 2.75rem 0.75rem;
+  border: 1px solid var(--main-border);
+  border-radius: 0.75rem;
+  background-color: var(--surface);
+  color: var(--main-text);
+  font-size: 1rem; /* 16px or more, otherwise iOS Safari zooms in on focus */
+  cursor: pointer;
+  transition:
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+[data-jalali-datepicker-input]:hover {
+  border-color: var(--gray-500);
+}
+
+[data-jalali-datepicker-input]:focus-visible {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 25%, transparent);
+}
+
+[data-jalali-datepicker-popover] {
+  z-index: 40;
+}
