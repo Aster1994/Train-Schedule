@@ -219,6 +219,9 @@ settings:
 importers:
   .:
     dependencies:
+      '@jalali-js/vue':
+        specifier: ^0.4.3
+        version: 0.4.3(vue@3.5.46(typescript@5.9.3))
       '@nuxt/fonts':
         specifier: ^1.2.0
         version: 1.2.1(@devframes/agentic@1.4.0)(@nuxt/schema@4.7.0)(cac@7.1.1)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(jiti@2.7.0)(lightningcss@1.33.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.157.0)(postcss@8.5.34)(rolldown@1.2.19)(rollup@4.68.8)(srvx@1.0.8)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
@@ -237,6 +240,9 @@ importers:
       '@nuxtjs/sitemap':
         specifier: ^9.2.0
         version: 9.2.0(f99c2950d75fd94335463e0aab2bccb7)
+      jalali-js:
+        specifier: ^0.4.3
+        version: 0.4.3
       nuxt:
         specifier: ^4.6.4
         version: 4.7.0(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@oxc-project/types@0.160.0)(@types/node@26.6.11)(@vue/compiler-sfc@3.5.46)(acorn@8.19.0)(bare-buffer@3.7.3)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(lightningcss@1.33.0)(mlly@1.8.2)(optionator@0.9.4)(oxc-parser@0.157.0)(rolldown@1.2.19)(rollup-plugin-visualizer@7.3.0(rolldown@1.2.19)(rollup@4.68.8))(rollup@4.68.8)(srvx@1.0.8)(supports-color@10.2.2)(terser@5.51.4)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue-tsc@3.3.14(typescript@5.9.3))(yaml@2.9.1)
@@ -1068,6 +1074,26 @@ packages:
       {
         integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==,
       }
+
+  '@jalali-js/holidays@0.4.3':
+    resolution:
+      {
+        integrity: sha512-PMP6AJXxBvnqqnOSgKE073XVcJ7i6dAbvLimJvKg2V+t0VOiiLeSky1IKULz32v969UxgqMbXFq91D6UU3pNzQ==,
+      }
+
+  '@jalali-js/i18n@0.4.3':
+    resolution:
+      {
+        integrity: sha512-lBgK2LFG4yGQ5MYwfWK54Gm+9gvKZlYn1MJxSMwzinqR9fvbf7vbMrx4DmNJNGUXODJzfhpkT4nh9iNdgeRe8A==,
+      }
+
+  '@jalali-js/vue@0.4.3':
+    resolution:
+      {
+        integrity: sha512-1jER6hCTxk71031PIXtrC6dKfo8KxIZrTq0ZGcDK/GUh95DkKYRN/Tce7arE2u2F4mND6QXH+P99RZzdZ6hOiw==,
+      }
+    peerDependencies:
+      vue: '>=3.4'
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution:
@@ -5039,6 +5065,12 @@ packages:
         integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==,
       }
 
+  jalali-js@0.4.3:
+    resolution:
+      {
+        integrity: sha512-DxNbBC9Tk2DiP/5K3nF8OTLLrvdeSf/eyJIXBw2/czno7U/iztVRR9+85EQrSDCBIin30sQqHyPFPzpYz5O/2w==,
+      }
+
   jiti@2.7.0:
     resolution:
       {
@@ -8190,6 +8222,19 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
+  '@jalali-js/holidays@0.4.3': {}
+
+  '@jalali-js/i18n@0.4.3':
+    dependencies:
+      jalali-js: 0.4.3
+
+  '@jalali-js/vue@0.4.3(vue@3.5.46(typescript@5.9.3))':
+    dependencies:
+      '@jalali-js/holidays': 0.4.3
+      '@jalali-js/i18n': 0.4.3
+      jalali-js: 0.4.3
+      vue: 3.5.46(typescript@5.9.3)
+
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -11010,6 +11055,8 @@ snapshots:
   isarray@1.0.0: {}
 
   isexe@2.0.0: {}
+
+  jalali-js@0.4.3: {}
 
   jiti@2.7.0: {}
 

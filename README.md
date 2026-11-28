@@ -16,7 +16,8 @@
 - `@nuxt/icon` (`Lucide` icon collection)
 - `@nuxt/image`
 - `@nuxtjs/color-mode`
-- `@nuxtjs/sitemap,` `@nuxtjs/robots`
+- `@nuxtjs/sitemap` + `@nuxtjs/robots`
+- `jalali-js/vue` + `jalali-js`
 - ESLint + Prettier
 
 ## Getting started
@@ -41,8 +42,7 @@ pnpm build && pnpm preview
 Copy `.env.example` to `.env` to change a value. They are checked in `env.ts`.
 
 | Variable                   | Default                                 |
-|----------------------------|-----------------------------------------|
+| -------------------------- | --------------------------------------- |
 | `NUXT_PUBLIC_API_BASE_URL` | `https://train.staging.mrbilit.com/api` |
 | `NUXT_PUBLIC_SITE_URL`     | `http://localhost:3000`                 |
 | `NUXT_PUBLIC_APP_ENV`      | `production`                            |
-
