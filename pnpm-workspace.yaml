@@ -1,0 +1,7 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+minimumReleaseAgeExclude:
+  - '@nuxt/fonts@1.2.1'
+  - fontaine@1.1.0
+  - fontless@1.4.0
