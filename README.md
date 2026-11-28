@@ -16,7 +16,8 @@
 - `@nuxt/icon` (`Lucide` icon collection)
 - `@nuxt/image`
 - `@nuxtjs/color-mode`
-- `@nuxtjs/sitemap,` `@nuxtjs/robots`
+- `@nuxtjs/sitemap` + `@nuxtjs/robots`
+- `jalali-js/vue` + `jalali-js`
 - ESLint + Prettier
 
 ## Getting started
@@ -46,3 +47,13 @@ Copy `.env.example` to `.env` to change a value. They are checked in `env.ts`.
 | `NUXT_PUBLIC_SITE_URL`     | `http://localhost:3000`                 |
 | `NUXT_PUBLIC_APP_ENV`      | `production`                            |
 
+## تصمیم فنی
+
+فقط یک صفحه و یک feature داریم. نتایج، وضعیت بارگذاری، خطا و فیلترها همین‌جا هستند و `visibleOptions` یک `computed` است؛
+پس فیلتر و مرتب‌سازی فقط روی داده‌ی دریافت‌شده کار می‌کنند و درخواست جدید نمی‌فرستند. اگر صفحه‌ی دومی به همین داده نیاز
+داشت، انتقالش به store کار کوچکی است. جست‌وجوی تازه می‌تواند وسط جست‌وجوی قبلی شروع شود و فقط پاسخ آخرین درخواست روی
+state اثر می‌گذارد.
+
+آدرس پایه، timeout و تبدیل خطا یک‌جا هستند. هر خطا بر اساس کد HTTP به `ApiError` با پیام فارسی تبدیل می‌شود  
+و یک toast خطا نشان داده می‌شود. صفحه علاوه بر آن، خطا
+را در خود صفحه با دکمه‌ی «تلاش دوباره» نشان می‌دهد، چون toast بعد از چند ثانیه می‌رود. 
