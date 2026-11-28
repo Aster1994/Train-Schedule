@@ -1,5 +1,6 @@
 <template>
-  <div class="flex min-h-dvh flex-col">
+  <div class="flex min-h-dvh flex-col rtl">
+    <Header />
     <main class="flex-1">
       <NuxtPage />
     </main>
