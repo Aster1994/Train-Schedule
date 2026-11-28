@@ -1,2 +1,4 @@
+@import './variables.css';
 @import './tailwind.css';
 @import './base.css';
+@import 'jalali-theme.css';

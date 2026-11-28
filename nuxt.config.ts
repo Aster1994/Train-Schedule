@@ -20,7 +20,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      htmlAttrs: { lang: 'fa', dir: 'rtl' },
+      htmlAttrs: { lang: 'fa' },
       title: 'جست‌وجوی بلیط قطار',
       titleTemplate: '%s · جست‌وجوی بلیط قطار',
       meta: [
