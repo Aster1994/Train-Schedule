@@ -32,7 +32,7 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#f4f6f8', media: '(prefers-color-scheme: light)' },
         { name: 'theme-color', content: '#0b1220', media: '(prefers-color-scheme: dark)' },
       ],
-      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
+      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/assets/images/logo.svg' }],
     },
   },
 
