@@ -121,7 +121,7 @@ watch(form, () => {
           title="قطار قابل رزروی پیدا نشد"
         />
 
-        <div v-else class="grid items-start gap-6 lg:grid-cols-[19rem_minmax(0,1fr)]">
+        <div class="grid items-start gap-6 lg:grid-cols-[19rem_minmax(0,1fr)]">
           <TrainFilterPanel
             v-model:keyword="view.keyword"
             v-model:only-after-noon="view.onlyAfterNoon"
